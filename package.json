@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.0.1",
+    "@vercel/analytics": "^1.5.0",
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.44.5",
     "geist": "^1.5.1",
